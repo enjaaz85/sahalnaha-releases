@@ -1,2 +1,8 @@
-# sahalnaha-releases
-Installers for Sahalnaha Software apps (Jamiyati, Exam Maker)
+# Sahalnaha Software · releases
+
+ملفات تثبيت برامج **منصة سهلناها للبرمجيات**. هذا المستودع لا يحتوي على كود، فقط ملفات التثبيت.
+
+- **جمعيتي** — لإدارة الجمعيات المالية: https://sahalnaha2.com
+- **صانع الاختبارات** — قريباً
+
+التحميل والتواصل: https://sahalnaha2.com · واتساب +968 9780 9026 · إنستغرام @sahalnaha.app
